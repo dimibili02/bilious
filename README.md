@@ -17,10 +17,12 @@
 
 **claude.ai:** Ρυθμίσεις → Capabilities → Skills → ανέβασε το [`humanizer-el.zip`](humanizer-el.zip).
 
-**Claude Code:** αντέγραψε τον φάκελο `humanizer-el` στο `~/.claude/skills/`:
+**Claude Code μέσα σε αυτό το repo:** δεν χρειάζεται τίποτα. Το skill βρίσκεται στο `.claude/skills/humanizer-el/` και φορτώνεται μόνο του όταν ανοίγεις το repo.
+
+**Claude Code σε άλλα projects:** αντέγραψε τον φάκελο στο `~/.claude/skills/`:
 
 ```bash
-cp -r humanizer-el ~/.claude/skills/
+cp -r .claude/skills/humanizer-el ~/.claude/skills/
 ```
 
 ## Χρήση
@@ -33,7 +35,7 @@ cp -r humanizer-el ~/.claude/skills/
 
 ## Δείγμα ύφους
 
-Για να μιμείται το δικό σου ύφος, επικόλλησε 2-3 παραγράφους που έγραψες εσύ στο `humanizer-el/references/deigma-yfous.md` και ξαναφτιάξε το zip.
+Για να μιμείται το δικό σου ύφος, επικόλλησε 2-3 παραγράφους που έγραψες εσύ στο `.claude/skills/humanizer-el/references/deigma-yfous.md` και ξαναφτιάξε το zip.
 
 Αν αλλάξεις κάποιο αρχείο του skill, το `humanizer-el.zip` πρέπει να ξαναφτιαχτεί για να περιέχει την αλλαγή.
 
